@@ -13,3 +13,6 @@ public class PostsServiceApplication {
 	}
 
 }
+// En minuto 37:00 del video "Load balancing con SCLBalancer" explica como instanciar multiples
+// instancias de este servicio para probar el balanceo de carga.
+// Para lograr esto, no debo tener la dependencia de devtools en el pom.xml

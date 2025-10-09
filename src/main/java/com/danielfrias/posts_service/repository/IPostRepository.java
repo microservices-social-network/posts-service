@@ -10,6 +10,6 @@ import java.util.List;
 @Repository
 public interface IPostRepository extends JpaRepository<Post, Long> {
 
-    @Query("SELECT p FROM Post p WHERE p.user_id = :userId")
-    List<Post> findPostsByUserId(Long userId);
+    @Query("SELECT p FROM Post p WHERE p.user_id = :user_id")
+    List<Post> findPostsByUserId(Long user_id);
 }

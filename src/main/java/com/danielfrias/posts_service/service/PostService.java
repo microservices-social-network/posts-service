@@ -14,7 +14,7 @@ public class PostService implements IPostService {
     private IPostRepository postRepository;
 
     @Override
-    public List<Post> getPostsByUserId(Long userId) {
-        return postRepository.findPostsByUserId(userId);
+    public List<Post> getPostsByUserId(Long user_id) {
+        return postRepository.findPostsByUserId(user_id);
     }
 }
